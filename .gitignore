@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+firebase-service-account.json
+
+# Misc
+*.stackdump
+*.zip
